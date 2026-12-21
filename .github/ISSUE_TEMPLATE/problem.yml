@@ -1,0 +1,39 @@
+name: A problem with Spora for Home Assistant
+description: Something does not work as described
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Do not post personal details: names, home or
+        network addresses, your Home Assistant's address, tokens, or log lines
+        that contain any of them. Spora members can write to Spora from the app.
+  - type: input
+    id: ha_version
+    attributes:
+      label: Home Assistant version
+      placeholder: "2026.12.2"
+    validations:
+      required: true
+  - type: input
+    id: spora_version
+    attributes:
+      label: Spora integration version
+      description: Settings → Devices & services → Spora
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install it?
+      options:
+        - The Spora installer
+        - The Marketplace
+        - By hand
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
