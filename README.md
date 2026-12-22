@@ -1,8 +1,8 @@
 # Spora for Home Assistant
 
-> **Early testing – not open yet.** This integration cannot be linked to a Spora
-> home today. If you install it now, adding Spora ends with "Spora for Home
-> Assistant is in early testing and not open yet". We will say here when it opens.
+> **By invitation for now.** Anyone can install this integration, but only invited
+> Spora homes can link their Home Assistant today. If yours is not one of them,
+> Spora says so when you link it. We will say here when it opens.
 
 [Spora](https://sporanetwork.ai) helps a home understand its own energy and
 comfort. This integration lets a Spora member's Home Assistant tell Spora about
@@ -69,9 +69,11 @@ Download it, restart Home Assistant, then add **Spora** under
 
 1. Delete Spora under **Settings → Devices & services**. That ends the link: Spora
    stops receiving anything from this Home Assistant.
-2. Remove its files: installed from the Marketplace, remove it there; installed
-   with the Spora installer, delete the `custom_components/spora` folder
-   (uninstalling the installer does not remove Spora), then restart.
+2. Remove its files: installed from the Marketplace, remove it there. Installed
+   with the Spora installer: **uninstall the installer app first** – it starts
+   with Home Assistant and would put the files back – then delete the
+   `custom_components/spora` folder (uninstalling the installer does not remove
+   it) and restart.
 
 ## Questions and problems
 
